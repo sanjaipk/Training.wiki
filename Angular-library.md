@@ -23,4 +23,9 @@ https://www.knowledgehut.com/blog/web-development/how-to-build-library-for-angul
 
 
 https://medium.com/@vivekkasture/convert-your-angular-libraries-into-web-components-8f2c4c658675
+https://github.dev/fboeller/microfrontends-with-angular/tree/recording/projects/bookings/src/micro-frontend
+https://github.com/PeterKassenaar/ng-monorepo/tree/master/projects/shared-lib/src/lib
+https://github.com/PeterKassenaar/ng-monorepo
+https://github.dev/fboeller/microfrontends-with-angular/tree/recording/projects/bookings/src/micro-frontend
+https://stackoverflow.com/questions/69407531/error-when-injecting-httpclient-in-angular-library-service
 
