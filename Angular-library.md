@@ -20,3 +20,7 @@ https://sandroroth.com/blog/angular-library
 https://spin.atomicobject.com/2021/11/15/building-angular-library/
 https://github.dev/brightlayer-ui/angular-component-library
 https://www.knowledgehut.com/blog/web-development/how-to-build-library-for-angular-apps
+
+
+https://medium.com/@vivekkasture/convert-your-angular-libraries-into-web-components-8f2c4c658675
+
