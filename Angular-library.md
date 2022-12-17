@@ -1,0 +1,22 @@
+Creating a data access library with NgRx Component Store:
+https://www.youtube.com/watch?v=4z6anukUjPk&ab_channel=LarsGyrupBrinkNielsen
+
+https://stackoverflow.com/questions/55927857/nullinjectorerror-no-provider-for-t
+https://stackoverflow.com/questions/55927857/nullinjectorerror-no-provider-for-t
+
+
+https://testapi.io/dashboard
+
+https://www.youtube.com/watch?v=WVnsM7Mp3JM&t=11s&ab_channel=pnpm
+
+https://www.youtube.com/watch?v=gYzAhW_glqc&ab_channel=JoshuaMorony
+
+
+https://github.com/joshuamorony?tab=repositories
+https://medium.com/@tanya/understanding-ngrx-effects-and-the-action-stream-1a74996a0c1c
+https://fireflysemantics.medium.com/creating-an-angular-9-npm-library-1a658ecfa3dc
+
+https://sandroroth.com/blog/angular-library
+https://spin.atomicobject.com/2021/11/15/building-angular-library/
+https://github.dev/brightlayer-ui/angular-component-library
+https://www.knowledgehut.com/blog/web-development/how-to-build-library-for-angular-apps
