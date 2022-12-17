@@ -38,3 +38,8 @@ https://github.dev/fboeller/microfrontends-with-angular/tree/recording/projects/
 
 https://stackoverflow.com/questions/69407531/error-when-injecting-httpclient-in-angular-library-service
 
+https://github.com/aelbore?tab=repositories&q=angular&type=&language=&sort=
+
+https://2019.ng-my.org/sessions
+
+https://www.youtube.com/watch?v=S6RaX7EKVjw&ab_channel=CodingLocker
