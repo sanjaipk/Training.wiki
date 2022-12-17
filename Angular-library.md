@@ -43,3 +43,5 @@ https://github.com/aelbore?tab=repositories&q=angular&type=&language=&sort=
 https://2019.ng-my.org/sessions
 
 https://www.youtube.com/watch?v=S6RaX7EKVjw&ab_channel=CodingLocker
+
+https://github.dev/fboeller/microfrontends-with-angular/tree/recording/projects/bookings/src/micro-frontend
