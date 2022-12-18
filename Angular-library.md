@@ -52,3 +52,5 @@ https://blog.bitsrc.io/share-components-from-your-angular-library-with-bit-6ab50
 
 https://github.dev/heikkilamarko/micro-frontends-app
 
+https://github.dev/microsoft/redux-micro-frontend
+
