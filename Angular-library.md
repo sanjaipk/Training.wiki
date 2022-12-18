@@ -54,3 +54,8 @@ https://github.dev/heikkilamarko/micro-frontends-app
 
 https://github.dev/microsoft/redux-micro-frontend
 
+https://github.dev/heikkilamarko/micro-frontends-app
+
+https://blog.bitsrc.io/sharing-components-with-angular-and-bit-b68896806c18
+
+https://github.com/auth/github_editor?redirect=%2Ffboeller%2Fmicrofrontends-with-angular%2Ftree%2Frecording%2Fprojects%2Fbookings%2Fsrc%2Fmicro-frontend&requestId=25838329-b426-478b-9bb0-815c83422953
