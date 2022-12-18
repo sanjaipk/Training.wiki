@@ -45,3 +45,10 @@ https://2019.ng-my.org/sessions
 https://www.youtube.com/watch?v=S6RaX7EKVjw&ab_channel=CodingLocker
 
 https://github.dev/fboeller/microfrontends-with-angular/tree/recording/projects/bookings/src/micro-frontend
+
+https://www.trendmicro.com/en_us/devops/21/h/micro-frontend-guide-technical-integrations.html
+
+https://blog.bitsrc.io/share-components-from-your-angular-library-with-bit-6ab500f578f3
+
+https://github.dev/heikkilamarko/micro-frontends-app
+
